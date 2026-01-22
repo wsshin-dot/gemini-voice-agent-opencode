@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "ngrok-server": {
+      "command": "python",
+      "args": [
+        "D:\workspace\appwithopencode\ngrok_mcp.py"
+      ]
+    }
+  }
+}

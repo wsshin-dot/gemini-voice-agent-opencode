@@ -1,0 +1,10 @@
+google-genai
+fastapi
+uvicorn
+websockets
+jinja2
+python-multipart
+python-dotenv
+pyaudio
+pyngrok
+fastmcp
